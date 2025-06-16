@@ -59,7 +59,7 @@ export default function Header() {
                 <span className="text-foreground/90 text-xs">Recommended!</span>
                 <Button
                   asChild
-                  className="cursor-pointer hover:bg-green-500 w-full bg-green-400 relative"
+                  className="cursor-pointer w-full relative"
                 >
                   <Link
                     href={`https://wa.me/${siteConfig.phone}`}
@@ -72,7 +72,7 @@ export default function Header() {
                 </Button>
                 <Button
                   asChild
-                  className="cursor-pointer relative bg-indigo-600 hover:bg-indigo-700"
+                  className="cursor-pointer relative"
                 >
                   <Link
                     href={`${siteConfig.discord}`}
