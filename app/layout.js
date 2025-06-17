@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://rahul.eu.org"),
   title: siteConfig.name,
   description: siteConfig.description,
   openGraph: {

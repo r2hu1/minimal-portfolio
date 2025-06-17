@@ -21,15 +21,27 @@ export default function Experience() {
       {exp.map((item, index) => (
         <div
           key={index}
-          className="border gap-1 grid hover:bg-secondary transition bg-card rounded-2xl px-4 py-3 relative group"
+          className="border gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group"
         >
           <div className="flex items-center justify-between flex-wrap gap-px">
             <h2 className="text-base font-bold">{item.title}</h2>
             <p className="text-xs text-foreground/80">{item.duration}</p>
           </div>
-          <p className="text-sm text-foreground/80">{item.description}</p>
+          <p className="text-sm text-foreground/90">{item.description}</p>
         </div>
       ))}
+      <div>
+        <h1 className="text-sm mt-9 relative after:absolute after:-right-20 after:top-1/2 after:translate-x-1/2 after:h-0.5 after:bg-border after:rounded-full after:w-32 w-fit after:hidden">
+          What i'm doing now?
+        </h1>
+        <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
+          <p className="text-sm text-foreground/90">
+            Currently I'm doing freelancing and building open source projects.
+            And actively looking for internships, jobs and other opportunities
+            to get involved in.
+          </p>
+        </div>
+      </div>
     </div>
   );
 }

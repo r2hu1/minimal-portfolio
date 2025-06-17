@@ -55,13 +55,13 @@ export default function RecentWorks() {
           href={repo.link}
           target="_blank"
           key={repo.name}
-          className="border hover:bg-secondary transition bg-card rounded-2xl px-4 py-3 relative group"
+          className="border transition hover:bg-card rounded-2xl px-4 py-3 relative group"
         >
           <h2 className="text-base font-bold">
             {repo.name.charAt(0).toUpperCase() + repo.name.slice(1)}
           </h2>
-          <p className="text-foreground/80 text-sm">{repo.description}</p>
-          <ExternalLink className="absolute top-3 text-foreground/80 opacity-0 transition group-hover:opacity-100 right-3 h-3 w-3" />
+          <p className="text-foreground/90 text-sm">{repo.description}</p>
+          <ExternalLink className="absolute top-3 text-foreground/90 opacity-0 transition group-hover:opacity-100 right-3 h-3 w-3" />
         </Link>
       ))}
     </section>
