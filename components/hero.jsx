@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section className="py-20">
       <div className="grid gap-5">
-        <h1 className="text-3xl wrap-break-word leading-tight sm:text-4xl font-extrabold text-left">
+        <h1 className="text-3xl leading-tight sm:text-4xl font-extrabold text-left">
           Hey! I am{" "}
           <span className="bg-indigo-500 px-2 text-black">
             {siteConfig.name}
