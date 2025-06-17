@@ -44,9 +44,10 @@ export default function Experience() {
         </h1>
         <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
           <p className="text-sm text-foreground/90">
-            Currently I'm doing freelancing and building open source projects.
-            And actively looking for internships, jobs and other opportunities
-            to get involved in.
+            Right now, I’m freelancing and working on some open source projects. I’m also actively exploring internships,
+             job opportunities pretty much anything that helps me grow. But honestly, my brain keeps nudging me to start a SaaS product.
+             Just waiting to stumble on the right problem or idea… who knows,
+              maybe it’ll turn into the next billion-dollar thing?"
           </p>
         </div>
       </div>
