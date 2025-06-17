@@ -6,10 +6,16 @@ const exp = [
       "It was a (UK) London based startup with great vision and a strong team of developers. I worked there as frontend developer, building their web application including the main landing page. And worked in integrating their backend apis with frontend.",
   },
   {
+    title: "Open-Source Developer",
+    duration: "2024 - Present",
+    description:
+      "I also code for open-source, I have created various open-source projects including web apps, backend, and ai stuff! I have also contributed to various open-source projects!",
+  },
+  {
     title: "Freelance Developer",
     duration: "2024 - Present",
     description:
-      "Rather than opensource, I also do freelancing work, mostly i prefer backend, web, app development projects. I have worked on various projects, including building scalable backend systems, designing and implementing user interfaces, and developing mobile applications.",
+      "Rather than open-source, I also do freelancing work, mostly i prefer backend, web, app development projects. I have worked on various projects, including building scalable backend systems, designing and implementing user interfaces, and developing mobile applications.",
   },
 ];
 export default function Experience() {
