@@ -48,6 +48,7 @@ export default function RecentWorks() {
         <h1 className="text-sm">
           Popular Projects{" "}
           <span className="text-xs text-foreground/80">(via github)</span>
+          <span className="ml-2 text-foreground/80">—</span>
         </h1>
       </div>
       {repos.map((repo) => (

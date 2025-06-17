@@ -16,7 +16,9 @@ export default function Experience() {
   return (
     <div className="grid gap-4 mt-14">
       <div className="mb-1">
-        <h1 className="text-sm">Working Experience</h1>
+        <h1 className="text-sm">
+          Working Experience <span className="ml-2 text-foreground/80">—</span>
+        </h1>
       </div>
       {exp.map((item, index) => (
         <div
@@ -32,7 +34,7 @@ export default function Experience() {
       ))}
       <div>
         <h1 className="text-sm mt-9 relative after:absolute after:-right-20 after:top-1/2 after:translate-x-1/2 after:h-0.5 after:bg-border after:rounded-full after:w-32 w-fit after:hidden">
-          What i'm doing now?
+          What i'm doing now? <span className="ml-2 text-foreground/80">—</span>
         </h1>
         <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
           <p className="text-sm text-foreground/90">
