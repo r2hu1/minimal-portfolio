@@ -3,7 +3,7 @@ const exp = [
     title: "Portals",
     duration: "04/03/25 - 03/06/25",
     description:
-      "It was a startup with great vision and a strong team of developers. I worked there as frontend developer, building responsive, user-friendly interfaces, transforming design concepts into seamless web experiences.",
+      "It was a (UK) London based startup with great vision and a strong team of developers. I worked there as frontend developer, building their web application including the main landing page. And worked in integrating their backend apis with frontend.",
   },
   {
     title: "Freelance Developer",
