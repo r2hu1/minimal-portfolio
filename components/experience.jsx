@@ -9,8 +9,8 @@ const exp = [
     title: "Open-Source Developer",
     duration: "2024 - Present",
     description:
-      "I also code for open-source, I have created various open-source projects including web apps, backend, and ai stuff! I have also contributed to various open-source projects!",
-  },
+      "I also love contributing to open source! I’ve built a bunch of open-source projects myself from web apps, apis, micro apps to backend systems and even some AI stuff. Plus, I’ve contributed to several other open-source projects along the way."
+      },
   {
     title: "Freelance Developer",
     duration: "2024 - Present",
