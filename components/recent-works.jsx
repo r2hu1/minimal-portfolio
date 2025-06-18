@@ -1,5 +1,6 @@
 "use client";
 import { ExternalLink } from "lucide-react";
+import { motion } from "framer-motion";
 import Link from "next/link";
 
 const repos = [
@@ -45,24 +46,47 @@ export default function RecentWorks() {
   return (
     <section className="grid gap-4 -mt-1">
       <div className="mb-1">
-        <h1 className="text-sm">
+        <motion.h1
+          initial={{ x: -50, opacity: 0 }}
+          animate={{ x: 0, opacity: 1 }}
+          transition={{
+            delay: 0.1,
+            type: "spring",
+            stiffness: 300,
+            damping: 20,
+          }}
+          className="text-sm">
           Popular Projects{" "}
           <span className="text-xs text-foreground/80">(via github)</span>
           <span className="ml-2 text-foreground/80">—</span>
-        </h1>
+        </motion.h1>
       </div>
-      {repos.map((repo) => (
+      {repos.map((repo, index) => (
         <Link
           href={repo.link}
           target="_blank"
           key={repo.name}
-          className="border transition hover:bg-card rounded-2xl px-4 py-3 relative group"
         >
-          <h2 className="text-base font-bold">
-            {repo.name.charAt(0).toUpperCase() + repo.name.slice(1)}
-          </h2>
-          <p className="text-foreground/90 text-sm">{repo.description}</p>
-          <ExternalLink className="absolute top-3 text-foreground/90 opacity-0 transition group-hover:opacity-100 right-3 h-3 w-3" />
+          <motion.div
+            initial={{ y: 30, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{
+              delay: index * 0.1,
+              type: "spring",
+              stiffness: 300,
+              damping: 20,
+            }}
+          >
+            <div
+              className="border transition hover:bg-card rounded-2xl px-4 py-3 group"
+            >
+              <h2 className="text-base font-bold flex items-center justify-between">
+                {repo.name.charAt(0).toUpperCase() + repo.name.slice(1)}
+                <ExternalLink className="-mt-2.5 -mr-1 text-foreground/90 opacity-0 transition group-hover:opacity-100 h-3 w-3" />
+              </h2>
+              <p className="text-foreground/90 text-sm">{repo.description}</p>
+            </div>
+          </motion.div>
         </Link>
       ))}
     </section>

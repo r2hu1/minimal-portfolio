@@ -3,10 +3,8 @@ import { siteConfig } from "@/lib/constants";
 import {
   Credenza,
   CredenzaBody,
-  CredenzaClose,
   CredenzaContent,
   CredenzaDescription,
-  CredenzaFooter,
   CredenzaHeader,
   CredenzaTitle,
   CredenzaTrigger,
@@ -15,15 +13,21 @@ import { Button } from "./ui/button";
 import {
   Dot,
   LucideExternalLink,
-  MessageCircleMore,
-  MessageCirclePlusIcon,
-  MessagesSquare,
 } from "lucide-react";
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 export default function Header() {
   return (
-    <div className="flex items-center bg-card/80 border justify-between py-1 px-1.5 rounded-3xl">
+    <motion.div
+      initial={{ y: -50, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{
+        type: "spring",
+        stiffness: 300,
+        damping: 20,
+      }}
+      className="flex items-center border justify-between py-1 px-1.5 rounded-3xl">
       <div className="flex items-center gap-3">
         <img
           className="h-10 w-10 rounded-2xl"
@@ -42,8 +46,7 @@ export default function Header() {
         <Credenza>
           <CredenzaTrigger asChild>
             <Button className="rounded-2xl ">
-              <span>Contact Me</span>
-              {/* <MessagesSquare className="!h-[18px] !w-[18px]" /> */}
+              Contact Me
             </Button>
           </CredenzaTrigger>
           <CredenzaContent>
@@ -120,6 +123,6 @@ export default function Header() {
           </CredenzaContent>
         </Credenza>
       </div>
-    </div>
+    </motion.div>
   );
 }

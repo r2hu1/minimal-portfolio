@@ -1,9 +1,19 @@
+"use client";
 import { siteConfig } from "@/lib/constants";
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 export default function Footer() {
   return (
-    <footer className="pt-16">
+    <motion.footer
+      initial={{ y: 50, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{
+        type: "spring",
+        stiffness: 300,
+        damping: 20,
+      }}
+      className="pt-16">
       <div>
         <p className="text-sm text-foreground/90">
           Built by <span className="font-bold">{siteConfig.name}</span> :)) you
@@ -33,6 +43,6 @@ export default function Footer() {
           </Link>
         </p>
       </div>
-    </footer>
+    </motion.footer>
   );
 }
