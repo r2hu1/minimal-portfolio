@@ -7,13 +7,13 @@ const exp = [
   },
   {
     title: "Open-Source Developer",
-    duration: "2024 - Present",
+    duration: "2022 - Present",
     description:
       "I also love contributing to open source! I’ve built a bunch of open-source projects myself from web apps, apis, micro apps to backend systems and even some AI stuff. Plus, I’ve contributed to several other open-source projects along the way."
       },
   {
     title: "Freelance Developer",
-    duration: "2024 - Present",
+    duration: "2023 - Present",
     description:
       "Rather than open-source, I also do freelancing work, mostly i prefer backend, web, app development projects. I have worked on various projects, including building scalable backend systems, designing and implementing user interfaces, and developing mobile applications.",
   },
