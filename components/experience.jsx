@@ -84,9 +84,7 @@ export default function Experience() {
           <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
             <p className="text-sm text-foreground/90">
               Right now, I’m freelancing and working on some open source projects. I’m also actively exploring internships,
-              job opportunities pretty much anything that helps me grow. But honestly, my brain keeps nudging me to start a SaaS product.
-              Just waiting to stumble on the right problem or idea… who knows,
-              maybe it’ll turn into the next billion-dollar thing?"
+              job opportunities pretty much anything that helps me grow.
             </p>
           </div>
         </motion.div>
