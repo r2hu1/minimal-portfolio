@@ -1,5 +1,6 @@
 "use client"
 import { motion } from "framer-motion";
+import ContactPopup from "./contact-popup";
 
 const exp = [
   {
@@ -82,9 +83,15 @@ export default function Experience() {
             damping: 20,
           }}>
           <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
+            <h1 className="text-base font-bold">Building Side Projects</h1>
             <p className="text-sm text-foreground/90">
-              Right now, I’m freelancing and working on some open source projects. I’m also actively exploring internships,
-              job opportunities pretty much anything that helps me grow.
+             Right now, I’m focused on building side projects that interest me and help me learn new things.
+            </p>
+          </div>
+          <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
+            <h1 className="text-base font-bold flex items-center justify-between">Exploring Opportunities</h1>
+            <p className="text-sm text-foreground/90">
+             I’m also freelancing and working on some open source projects, while actively exploring internships, job opportunities pretty much anything that helps me grow.
             </p>
           </div>
         </motion.div>
