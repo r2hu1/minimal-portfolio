@@ -1,3 +1,4 @@
+import CallToAction from "@/components/cta";
 import Experience from "@/components/experience";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <RecentWorks />
       <Experience />
+      <CallToAction/>
       <Footer />
     </div>
   );
