@@ -22,7 +22,7 @@ export default function Hero() {
           <span className="bg-indigo-500 px-2 text-black">
             {siteConfig.name}
           </span>
-          , Full Stack Developer based in India!
+          , a self taught Full Stack Developer!
         </motion.h1>
         <motion.p
           initial={{ x: -50, opacity: 0 }}
