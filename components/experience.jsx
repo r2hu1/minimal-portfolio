@@ -89,12 +89,12 @@ export default function Experience() {
              I’m also freelancing and working on some open source projects, while actively exploring internships, job opportunities pretty much anything that helps me grow.
             </p>
           </div>
-          <div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
+          {/*<div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
             <h1 className="text-base font-bold">Building Cavio.pro</h1>
             <p className="text-sm text-foreground/90">
              Right now, I’m building an ai micro saas @ <Link href="https://www.cavio.pro" className="text-foreground">cavio.pro</Link> maybe it will be the next big thing or just an learning experience, who knows!?
             </p>
-          </div>
+          </div>*/}
         </motion.div>
       </div>
     </div>
