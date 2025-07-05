@@ -2,6 +2,7 @@
 import { ExternalLink } from "lucide-react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import { siteConfig } from "@/lib/constants";
 
 const repos = [
   {
@@ -63,7 +64,7 @@ const repos = [
 export default function RecentWorks() {
   return (
     <section className="grid gap-4 -mt-1">
-      <div className="mb-1">
+      <div className="mb-1 flex items-center justify-between">
         <motion.h1
           initial={{ x: -50, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
@@ -79,6 +80,24 @@ export default function RecentWorks() {
           <span className="text-xs text-foreground/80">(via github)</span>
           <span className="ml-2 text-foreground/80">—</span>
         </motion.h1>
+        <motion.button
+          initial={{ x: 50, opacity: 0 }}
+          animate={{ x: 0, opacity: 1 }}
+          transition={{
+            delay: 0.2,
+            type: "spring",
+            stiffness: 300,
+            damping: 20,
+          }}
+          className="text-sm text-foreground/80 hover:text-foreground"
+        >
+          <Link
+            href={siteConfig.github}
+            className="text-xs underline text-foreground/80"
+          >
+            view all
+          </Link>
+        </motion.button>
       </div>
       {repos.map((repo, index) => (
         <Link href={repo.link} target="_blank" key={repo.name}>
