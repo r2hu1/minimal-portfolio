@@ -51,6 +51,13 @@ const repos = [
       "an snippets sharing web app with output for developers & non-developers ( in dev )",
     link: "https://github.com/r2hu1/codebin",
   },
+
+  {
+    name: "Shadcn Cookie Consent",
+    description:
+      "Beautifully designed, customizable cookie consent for web built on top of shadcn-ui and tailwind-css!",
+    link: "https://github.com/r2hu1/shadcn-cookie-consent",
+  },
 ];
 
 export default function RecentWorks() {
