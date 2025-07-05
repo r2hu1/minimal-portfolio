@@ -5,10 +5,21 @@ import Link from "next/link";
 
 const repos = [
   {
+    name: "Passbit",
+    description:
+      "An end-to-end password manager's backend using nitro.build and various other technologies!",
+    link: "https://github.com/r2hu1/passbit",
+  },
+  {
     name: "Mysocials",
     description:
       "An open-source link-in-bio tool designed to simplify the management of social media links.",
     link: "https://github.com/r2hu1/mysocials",
+  },
+  {
+    name: "XVote",
+    description: "An anonymous highly encrypted polling web app",
+    link: "https://github.com/r2hu1/xvote",
   },
   {
     name: "Musichub",
@@ -55,18 +66,15 @@ export default function RecentWorks() {
             stiffness: 300,
             damping: 20,
           }}
-          className="text-sm">
+          className="text-sm"
+        >
           Popular Projects{" "}
           <span className="text-xs text-foreground/80">(via github)</span>
           <span className="ml-2 text-foreground/80">—</span>
         </motion.h1>
       </div>
       {repos.map((repo, index) => (
-        <Link
-          href={repo.link}
-          target="_blank"
-          key={repo.name}
-        >
+        <Link href={repo.link} target="_blank" key={repo.name}>
           <motion.div
             initial={{ y: 30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
@@ -77,9 +85,7 @@ export default function RecentWorks() {
               damping: 20,
             }}
           >
-            <div
-              className="border transition hover:bg-card rounded-2xl px-4 py-3 group"
-            >
+            <div className="border transition hover:bg-card rounded-2xl px-4 py-3 group">
               <h2 className="text-base font-bold flex items-center justify-between">
                 {repo.name.charAt(0).toUpperCase() + repo.name.slice(1)}
                 <ExternalLink className="-mt-2.5 -mr-1 text-foreground/90 opacity-0 transition group-hover:opacity-100 h-3 w-3" />
