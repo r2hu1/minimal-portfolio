@@ -105,6 +105,7 @@ export default function RecentWorks() {
           </Link>
         </motion.button>
       </div>
+      <div className="grid sm:grid-cols-2 gap-4">
       {repos.map((repo, index) => (
         <Link href={repo.link} target="_blank" key={repo.name}>
           <motion.div
@@ -127,6 +128,7 @@ export default function RecentWorks() {
           </motion.div>
         </Link>
       ))}
+        </div>
     </section>
   );
 }
