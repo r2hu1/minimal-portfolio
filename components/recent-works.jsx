@@ -6,6 +6,12 @@ import { siteConfig } from "@/lib/constants";
 
 const repos = [
   {
+    name: "Slate",
+    description:
+      "A highly AI-integrated, modular writing app with folders, search, and a beautifully crafted editor experience.",
+      link: "https://github.com/r2hu1/slate",
+  },
+  {
     name: "Passbit",
     description:
       "An end-to-end password manager's backend using nitro.build and various other technologies!",
