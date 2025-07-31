@@ -25,7 +25,8 @@ const repos = [
   },
   {
     name: "XVote",
-    description: "An anonymous highly encrypted polling web app",
+    description:
+      "An anonymous highly encrypted polling web app with file based auth.",
     link: "https://github.com/r2hu1/xvote",
   },
   {
