@@ -17,7 +17,9 @@ export default function Hero() {
             type: "spring",
             stiffness: 300,
             damping: 20,
-          }} className="text-3xl leading-tight sm:text-4xl font-extrabold text-left">
+          }}
+          className="text-3xl leading-tight sm:text-4xl font-bold text-left"
+        >
           Hey! I am{" "}
           <span className="bg-indigo-500 px-2 text-black">
             {siteConfig.name}
@@ -33,13 +35,14 @@ export default function Hero() {
             stiffness: 300,
             damping: 20,
           }}
-          className="text-base sm:text-lg text-foreground/90 ">
+          className="text-base sm:text-lg text-foreground/80 "
+        >
           I'm a passionate developer who loves building high-quality, scalable,
           and user-friendly apps. I've worked with a bunch of different
           technologies — from frontend to backend, and even native mobile
           development.
         </motion.p>
-        <div className="flex items-center gap-3 w-full">
+        <div className="flex items-center gap-3 w-full mt-2">
           <motion.div
             initial={{ x: -50, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}

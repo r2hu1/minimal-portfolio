@@ -1,11 +1,11 @@
-import { Bricolage_Grotesque } from "next/font/google";
+import { Geist } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/constants";
 
-const poppins = Bricolage_Grotesque({
-  weight:["200","300","400","500","600","700","800"],
-  subsets:["latin"]
-})
+const poppins = Geist({
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  subsets: ["latin"],
+});
 
 export const metadata = {
   metadataBase: new URL("https://rahul.eu.org"),
@@ -28,11 +28,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`${poppins.className} antialiased`}
-      >
-        {children}
-      </body>
+      <body className={`${poppins.className} antialiased`}>{children}</body>
     </html>
   );
 }
