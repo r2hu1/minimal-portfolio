@@ -6,10 +6,10 @@ import { siteConfig } from "@/lib/constants";
 
 const repos = [
   {
-    name: "Slate",
+    name: "Cavio",
     description:
       "A highly AI-integrated, modular writing app with folders, search, and more.",
-    link: "https://github.com/r2hu1/slate",
+    link: "https://github.com/r2hu1/cavio",
   },
   {
     name: "Passbit",
