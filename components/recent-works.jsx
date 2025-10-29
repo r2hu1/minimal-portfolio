@@ -5,6 +5,12 @@ import Link from "next/link";
 import { siteConfig } from "@/lib/constants";
 
 const repos = [
+    {
+    name: "Ration",
+    description:
+      "Self-hostable encrypted cloud for .env variables built for teams & personal.",
+    link: "https://github.com/r2hu1/ration",
+  },
   {
     name: "Cavio",
     description:
