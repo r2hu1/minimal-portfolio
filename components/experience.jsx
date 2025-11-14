@@ -6,7 +6,7 @@ import Link from "next/link";
 const exp = [
 	{
 		title: "Tayst AI",
-		duration: "17/09/25 - Ongoing",
+		duration: "17/09/25 - Present",
 		description:
 			"As a Founding Engineer at Tayst, a U.S.-based startup, I’m building the company’s scalable backend and microservices infrastructure, while also contributing to the frontend to deliver a seamless user experience.",
 	},
