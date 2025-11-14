@@ -68,48 +68,6 @@ export default function Experience() {
 					</div>
 				</motion.div>
 			))}
-			<div>
-				<motion.h1
-					initial={{ x: -50, opacity: 0 }}
-					animate={{ x: 0, opacity: 1 }}
-					transition={{
-						delay: 0.1,
-						type: "spring",
-						stiffness: 300,
-						damping: 20,
-					}}
-					className="text-sm mt-9 relative after:absolute after:-right-20 after:top-1/2 after:translate-x-1/2 after:h-0.5 after:bg-border after:rounded-full after:w-32 w-fit after:hidden"
-				>
-					What i'm doing now? <span className="ml-2 text-foreground/80">—</span>
-				</motion.h1>
-				<motion.div
-					initial={{ y: 30, opacity: 0 }}
-					animate={{ y: 0, opacity: 1 }}
-					transition={{
-						delay: 0.2,
-						type: "spring",
-						stiffness: 300,
-						damping: 20,
-					}}
-				>
-					<div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
-						<h1 className="text-base font-bold flex items-center justify-between">
-							Exploring Opportunities
-						</h1>
-						<p className="text-sm text-foreground/90">
-							I’m also freelancing and working on some open source projects,
-							while actively exploring internships, job opportunities pretty
-							much anything that helps me grow.
-						</p>
-					</div>
-					{/*<div className="border mt-5 gap-1 grid hover:bg-card transition rounded-2xl px-4 py-3 relative group">
-            <h1 className="text-base font-bold">Building Cavio.pro</h1>
-            <p className="text-sm text-foreground/90">
-             Right now, I’m building an ai micro saas @ <Link href="https://www.cavio.pro" className="text-foreground">cavio.pro</Link> maybe it will be the next big thing or just an learning experience, who knows!?
-            </p>
-          </div>*/}
-				</motion.div>
-			</div>
 		</div>
 	);
 }
